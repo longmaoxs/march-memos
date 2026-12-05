@@ -294,7 +294,7 @@ test("starts with no network and shows the timeline and a memo opened earlier", 
   await expect(offlineStatus()).toHaveText("Offline");
   // The timeline says how fresh it is.
   await expect(page.locator("[data-list-freshness]")).toContainText("Showing memos as of");
-  await expect(page.getByText("Can't reach Memos")).toHaveCount(0);
+  await expect(page.getByText("Can't reach march-memos")).toHaveCount(0);
 
   await page.goto(`/${name}`);
   await expect(page.locator("main").getByText("Written online, first").first()).toBeVisible();
@@ -454,7 +454,7 @@ test("turning the device switch off deletes the kept copy and keeps unsent memos
 
   // Nothing is kept to start from now, and the server gives no answer: the app waits.
   await page.goto("/");
-  await expect(page.getByText("Can't reach Memos")).toBeVisible();
+  await expect(page.getByText("Can't reach march-memos")).toBeVisible();
   // It has not signed anyone out: the session is still there.
   expect(await page.evaluate(() => localStorage.getItem("memos_access_token"))).toBeTruthy();
   expect(await kept()).toEqual({ views: 0, snapshots: 0, images: false });
@@ -1056,7 +1056,7 @@ test("offers a reload when a new version is deployed, and switches only when ask
         url: languageUrl,
       }),
     ).toBe(true);
-    await expect(updateNotice()).toContainText("Memos was updated");
+    await expect(updateNotice()).toContainText("march-memos was updated");
     await expect(updateNotice()).toContainText("Reload");
     // It is a row in the sidebar, not something laid over the page: the composer's button is not covered.
     await expect(page.getByRole("dialog")).toHaveCount(0);
@@ -1152,7 +1152,7 @@ test("lands on sign-in when the session was revoked, and keeps nothing of it", a
 
   // The server answered, and refused: that is a sign-out, unlike a server that gives no answer.
   await expect(page.getByRole("textbox", { name: "Username" })).toBeVisible();
-  await expect(page.getByText("Can't reach Memos")).toHaveCount(0);
+  await expect(page.getByText("Can't reach march-memos")).toHaveCount(0);
   await expect.poll(kept).toEqual({ views: 0, snapshots: 0, images: false });
 });
 
@@ -1174,7 +1174,7 @@ test("queues and sends on a plain-HTTP origin, where nothing can be kept for rea
 
     // The unsent memo is in the browser's database, so it outlives the page.
     await plain.reload();
-    await expect(plain.getByText("Can't reach Memos")).toBeVisible();
+    await expect(plain.getByText("Can't reach march-memos")).toBeVisible();
     expect(await outbox(plain)).toEqual({ queued: 1, rejected: 0 });
 
     await startServer(plainContext);

@@ -34,10 +34,16 @@ func TestAnswerMemos(t *testing.T) {
 	messages, ok := request["messages"].([]any)
 	require.True(t, ok)
 	require.Len(t, messages, 2)
-	system := messages[0].(map[string]any)["content"].(string)
+	systemMessage, ok := messages[0].(map[string]any)
+	require.True(t, ok)
+	system, ok := systemMessage["content"].(string)
+	require.True(t, ok)
 	require.Contains(t, system, "untrusted data")
 	require.Contains(t, system, "only the memo sources")
-	input := messages[1].(map[string]any)["content"].(string)
+	inputMessage, ok := messages[1].(map[string]any)
+	require.True(t, ok)
+	input, ok := inputMessage["content"].(string)
+	require.True(t, ok)
 	require.Contains(t, input, "Project Atlas launches Tuesday")
 }
 
