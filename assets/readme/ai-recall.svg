@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="100%" role="img" aria-labelledby="ai-recall-title ai-recall-desc">
+  <title id="ai-recall-title">How optional AI recall works in march-memos</title>
+  <desc id="ai-recall-desc">Memos send their text to an embedding model and are stored in a local vector index. Semantic search returns matching memos, while Ask retrieves relevant excerpts, sends them to a text model, and returns an answer with linked sources. Results are limited to memos the signed-in caller can read.</desc>
+  <defs>
+    <pattern id="paper-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#D9E5E6" stroke-width="1" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#477FA8" />
+    </marker>
+  </defs>
+
+  <rect width="1200" height="470" fill="#F1F6F5" />
+  <rect width="1200" height="470" fill="url(#paper-grid)" opacity="0.55" />
+  <path d="M48 100 H1152" stroke="#C8D7D9" stroke-width="1.5" />
+
+  <text x="48" y="48" fill="#1E2B2D" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="700">Optional AI recall, end to end</text>
+  <text x="48" y="81" fill="#58686B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20">Search by meaning and ask grounded questions without changing the memo timeline.</text>
+  <rect x="982" y="27" width="170" height="36" rx="18" fill="#DDEBE8" stroke="#AFCBC5" />
+  <text x="1067" y="51" text-anchor="middle" fill="#2F6658" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">AI IS OPTIONAL</text>
+
+  <rect x="48" y="122" width="300" height="272" rx="14" fill="#FCFDFC" stroke="#C8D7D9" stroke-width="1.5" />
+  <text x="70" y="151" fill="#477FA8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">01 · MEMOS</text>
+  <text x="70" y="186" fill="#1E2B2D" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="700">Your timeline</text>
+  <text x="70" y="214" fill="#58686B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">Notes, comments, and spaces</text>
+  <rect x="70" y="234" width="256" height="92" rx="10" fill="#EEF4F4" />
+  <path d="M96 248 V312" stroke="#A9C2C7" stroke-width="2" />
+  <circle cx="96" cy="258" r="5" fill="#477FA8" />
+  <circle cx="96" cy="282" r="5" fill="#477FA8" />
+  <circle cx="96" cy="306" r="5" fill="#477FA8" />
+  <path d="M114 256 H300 M114 280 H275 M114 304 H286" stroke="#8EA7AB" stroke-width="8" stroke-linecap="round" />
+  <text x="70" y="358" fill="#58686B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">One search surface across the instance.</text>
+  <text x="70" y="378" fill="#58686B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">Word search still works on its own.</text>
+
+  <path d="M348 258 H384" stroke="#477FA8" stroke-width="2.5" marker-end="url(#arrow)" />
+
+  <rect x="392" y="122" width="416" height="272" rx="14" fill="#FCFDFC" stroke="#C8D7D9" stroke-width="1.5" />
+  <text x="416" y="151" fill="#477FA8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">02 · OPTIONAL AI</text>
+  <text x="416" y="186" fill="#1E2B2D" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="700">Embed, then recall</text>
+  <rect x="416" y="206" width="368" height="48" rx="9" fill="#F7EBD8" stroke="#E4C99E" />
+  <text x="432" y="236" fill="#704B1D" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="650">All memo text, private included</text>
+  <path d="M600 254 V270" stroke="#477FA8" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="416" y="272" width="368" height="48" rx="9" fill="#E7F0F6" stroke="#B8CEDA" />
+  <text x="432" y="302" fill="#274B61" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="650">Embedding model</text>
+  <text x="768" y="302" text-anchor="end" fill="#526C79" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">configured provider</text>
+  <path d="M600 320 V336" stroke="#477FA8" stroke-width="2" marker-end="url(#arrow)" />
+  <rect x="416" y="338" width="368" height="48" rx="9" fill="#E3EFEC" stroke="#B6D0C8" />
+  <text x="432" y="368" fill="#285749" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="650">Local vector index</text>
+  <text x="768" y="368" text-anchor="end" fill="#527068" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">derived, rebuildable</text>
+
+  <path d="M808 258 H844" stroke="#477FA8" stroke-width="2.5" marker-end="url(#arrow)" />
+
+  <rect x="852" y="122" width="300" height="272" rx="14" fill="#FCFDFC" stroke="#C8D7D9" stroke-width="1.5" />
+  <text x="874" y="151" fill="#477FA8" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="700">03 · RECALL</text>
+  <text x="874" y="186" fill="#1E2B2D" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="700">Search or ask</text>
+  <rect x="874" y="206" width="256" height="70" rx="9" fill="#E7F0F6" stroke="#B8CEDA" />
+  <text x="890" y="232" fill="#274B61" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="650">Semantic search</text>
+  <text x="890" y="258" fill="#526C79" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">dentist → root canal memo</text>
+  <rect x="874" y="290" width="256" height="90" rx="9" fill="#E3EFEC" stroke="#B6D0C8" />
+  <text x="890" y="316" fill="#285749" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="650">Ask your memos</text>
+  <text x="890" y="342" fill="#527068" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">Answer + linked sources</text>
+  <text x="890" y="366" fill="#527068" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">Text model uses excerpts</text>
+
+  <path d="M48 424 H1152" stroke="#C8D7D9" stroke-width="1.5" />
+  <rect x="48" y="438" width="16" height="13" rx="3" fill="none" stroke="#477FA8" stroke-width="2" />
+  <path d="M52 438 V434 C52 426 60 426 60 434 V438" fill="none" stroke="#477FA8" stroke-width="2" stroke-linecap="round" />
+  <text x="76" y="451" fill="#3F5559" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600">Results respect the signed-in caller's memo access.</text>
+  <text x="1152" y="451" text-anchor="end" fill="#58686B" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18">Ask uses only the excerpts needed for an answer.</text>
+</svg>
